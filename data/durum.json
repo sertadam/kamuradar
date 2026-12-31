@@ -1,0 +1,76 @@
+{
+  "kaynaklar": {
+    "kamuilan": {
+      "durum": "ERISIM_ENGELI",
+      "http_kodu": 403,
+      "cekilen_adet": 0,
+      "yeni_adet": 0,
+      "hata_ozeti": "HTTP 403",
+      "son_basarili_tr": null,
+      "manuel_kontrol_url": "https://kamuilan.sbb.gov.tr/",
+      "art_arda_hata": 1
+    },
+    "kariyerkapisi": {
+      "durum": "BAGLANTI_HATASI",
+      "http_kodu": null,
+      "cekilen_adet": 0,
+      "yeni_adet": 0,
+      "hata_ozeti": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://kariyerkapisi.gov.tr/isealim\", waiting until \"networkidle\"\n",
+      "son_basarili_tr": null,
+      "manuel_kontrol_url": "https://kariyerkapisi.gov.tr/isealim",
+      "art_arda_hata": 1
+    },
+    "iskur": {
+      "durum": "OK",
+      "http_kodu": 200,
+      "cekilen_adet": 5,
+      "yeni_adet": 5,
+      "hata_ozeti": "",
+      "son_basarili_tr": "2027-01-01T00:43:58+03:00",
+      "manuel_kontrol_url": "https://esube.iskur.gov.tr/istihdam/AcikisilanAra.aspx",
+      "art_arda_hata": 0
+    },
+    "ilangov": {
+      "durum": "OK",
+      "http_kodu": 200,
+      "cekilen_adet": 20,
+      "yeni_adet": 20,
+      "hata_ozeti": "",
+      "son_basarili_tr": "2027-01-01T00:44:28+03:00",
+      "manuel_kontrol_url": "https://www.ilan.gov.tr/ilan/kategori/44/kamu-personel-alim-ve-sinavlari",
+      "art_arda_hata": 0
+    },
+    "resmigazete": {
+      "durum": "ERISIM_ENGELI",
+      "http_kodu": 200,
+      "cekilen_adet": 0,
+      "yeni_adet": 0,
+      "hata_ozeti": "CAPTCHA olabilir; elle kontrol edin",
+      "son_basarili_tr": null,
+      "manuel_kontrol_url": "https://www.resmigazete.gov.tr/",
+      "art_arda_hata": 1
+    },
+    "yerelyonetimler": {
+      "durum": "BAGLANTI_HATASI",
+      "http_kodu": null,
+      "cekilen_adet": 0,
+      "yeni_adet": 0,
+      "hata_ozeti": "ConnectTimeout: timed out",
+      "son_basarili_tr": null,
+      "manuel_kontrol_url": "https://yerelyonetimler.csb.gov.tr/",
+      "art_arda_hata": 1
+    },
+    "osym": {
+      "durum": "OK",
+      "http_kodu": 200,
+      "cekilen_adet": 2,
+      "yeni_adet": 2,
+      "hata_ozeti": "",
+      "son_basarili_tr": "2027-01-01T00:46:02+03:00",
+      "manuel_kontrol_url": "https://www.osym.gov.tr/",
+      "art_arda_hata": 0
+    }
+  },
+  "son_tarama_tr": "2027-01-01T00:46:02+03:00",
+  "sonraki_tahmini_tr": "2027-01-01T01:07:00+03:00"
+}
