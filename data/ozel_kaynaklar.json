@@ -1,0 +1,9 @@
+[
+  {
+    "ad": "Örnek kaynak",
+    "url": "https://example.org/duyurular",
+    "tip": "html_liste",
+    "anahtar_kelimeler": ["alım", "personel"],
+    "aktif": false
+  }
+]

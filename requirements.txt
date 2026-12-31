@@ -1,0 +1,6 @@
+tzdata
+pytest
+pypdf>=5
+httpx
+beautifulsoup4
+playwright
