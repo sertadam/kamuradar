@@ -8,7 +8,7 @@
       "hata_ozeti": "HTTP 403",
       "son_basarili_tr": null,
       "manuel_kontrol_url": "https://kamuilan.sbb.gov.tr/",
-      "art_arda_hata": 6
+      "art_arda_hata": 7
     },
     "kariyerkapisi": {
       "durum": "BAGLANTI_HATASI",
@@ -18,25 +18,25 @@
       "hata_ozeti": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://kariyerkapisi.gov.tr/isealim\", waiting until \"networkidle\"\n",
       "son_basarili_tr": null,
       "manuel_kontrol_url": "https://kariyerkapisi.gov.tr/isealim",
-      "art_arda_hata": 6
+      "art_arda_hata": 7
     },
     "iskur": {
       "durum": "OK",
       "http_kodu": 200,
-      "cekilen_adet": 5,
+      "cekilen_adet": 0,
       "yeni_adet": 0,
       "hata_ozeti": "",
-      "son_basarili_tr": "2027-01-02T10:42:20+03:00",
+      "son_basarili_tr": "2027-01-02T16:05:48+03:00",
       "manuel_kontrol_url": "https://esube.iskur.gov.tr/istihdam/AcikisilanAra.aspx",
       "art_arda_hata": 0
     },
     "ilangov": {
       "durum": "OK",
       "http_kodu": 200,
-      "cekilen_adet": 20,
+      "cekilen_adet": 0,
       "yeni_adet": 0,
       "hata_ozeti": "",
-      "son_basarili_tr": "2027-01-02T10:42:49+03:00",
+      "son_basarili_tr": "2027-01-02T16:05:54+03:00",
       "manuel_kontrol_url": "https://www.ilan.gov.tr/ilan/kategori/44/kamu-personel-alim-ve-sinavlari",
       "art_arda_hata": 0
     },
@@ -48,7 +48,7 @@
       "hata_ozeti": "CAPTCHA olabilir; elle kontrol edin",
       "son_basarili_tr": null,
       "manuel_kontrol_url": "https://www.resmigazete.gov.tr/",
-      "art_arda_hata": 6
+      "art_arda_hata": 7
     },
     "yerelyonetimler": {
       "durum": "BAGLANTI_HATASI",
@@ -58,19 +58,19 @@
       "hata_ozeti": "ConnectTimeout: timed out",
       "son_basarili_tr": null,
       "manuel_kontrol_url": "https://yerelyonetimler.csb.gov.tr/",
-      "art_arda_hata": 6
+      "art_arda_hata": 7
     },
     "osym": {
       "durum": "OK",
       "http_kodu": 200,
-      "cekilen_adet": 2,
+      "cekilen_adet": 0,
       "yeni_adet": 0,
       "hata_ozeti": "",
-      "son_basarili_tr": "2027-01-02T10:44:25+03:00",
+      "son_basarili_tr": "2027-01-02T16:07:30+03:00",
       "manuel_kontrol_url": "https://www.osym.gov.tr/",
       "art_arda_hata": 0
     }
   },
-  "son_tarama_tr": "2027-01-02T10:44:25+03:00",
-  "sonraki_tahmini_tr": "2027-01-02T11:07:00+03:00"
+  "son_tarama_tr": "2027-01-02T16:07:30+03:00",
+  "sonraki_tahmini_tr": "2027-01-02T16:37:00+03:00"
 }
